@@ -1,21 +1,21 @@
 # biterik/arxiv-daily-digest — repo vitals
 
 ![stars](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbiterik%2Farxiv-daily-digest%2Fvitals%2Fbadge%2Fstars.json) ![views/week](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbiterik%2Farxiv-daily-digest%2Fvitals%2Fbadge%2Fviews-week.json) 
-_Updated 2026-11-29T12:01:29Z (UTC) · machine-readable: [VITALS.json](VITALS.json) · full history: [history.ndjson](history.ndjson) · daily snapshots: [snapshots/](snapshots/)_
+_Updated 2026-11-30T13:49:41Z (UTC) · machine-readable: [VITALS.json](VITALS.json) · full history: [history.ndjson](history.ndjson) · daily snapshots: [snapshots/](snapshots/)_
 
 | | |
 |---|---|
 | Repository created | 2025-10-05 |
-| Tracked by repo-vitals since | 2026-06-25 (158 days)³ |
+| Tracked by repo-vitals since | 2026-06-25 (159 days)³ |
 
 
 ## Summary
 
 | Metric | 30 d | 90 d | 365 d |
 |---|---:|---:|---:|
-| Views | 14 | 42 | 50 |
-| Unique visitors¹ | 14 | 42 | 49 |
-| Clones | 224 | 688 | 900 |
+| Views | 16 | 44 | 53 |
+| Unique visitors¹ | 15 | 43 | 51 |
+| Clones | 223 | 687 | 901 |
 | Stars gained | 0 | 0 | 0 |
 | Release downloads gained | 0 | 0 | 0 |
 
@@ -23,14 +23,14 @@ _Updated 2026-11-29T12:01:29Z (UTC) · machine-readable: [VITALS.json](VITALS.js
 
 ## Since tracking began
 
-Everything recorded so far, from 2026-06-25 (158 days) — the total, and the same total expressed as an average rate.
+Everything recorded so far, from 2026-06-25 (159 days) — the total, and the same total expressed as an average rate.
 
 | Metric | Total | Average / 30 d |
 |---|---:|---:|
-| Views | 50 | 9.5 |
-| Unique visitors¹ | 49 | 9.3 |
-| Clones | 900 | 170.9 |
-| Unique cloners¹ | 614 | 116.6 |
+| Views | 53 | 10.0 |
+| Unique visitors¹ | 51 | 9.6 |
+| Clones | 901 | 170.0 |
+| Unique cloners¹ | 615 | 116.0 |
 | Stars gained | 1 | 0.2 |
 | Release downloads gained | 0 | 0.0 |
 
@@ -39,24 +39,26 @@ Averages are the total divided by days tracked, times 30 — not a projection.
 ## Trends — last 30 days
 
 ```
-views  ▃▁█▃▃▁▃▁▁▃▃▁▁▁▁▁▁▅▁▁▁▃▃▁▁▁▁▁▁·  (14 total)
-clones ▁▁▁▆▃▁▅▅▂▅▇▅▆▄▁▁▁▁▅▂▁▁▁▆▁▆▁█▃·  (224 total)
+views  ▁█▃▃▁▃▁▁▃▃▁▁▁▁▁▁▅▁▁▁▃▃▁▁▁▁▁▁▆·  (16 total)
+clones ▁▁▆▃▁▅▅▂▅▇▅▆▄▁▁▁▁▅▂▁▁▁▆▁▆▁█▃▁·  (223 total)
 ```
 
 ('·' = day without data)
 
 Stars: **1** (+0 in 30 d, +0 in 7 d)
-**Conversion funnel (30 d):** 14 unique visitors → 143 unique cloners → 0 stars gained → 0 downloads gained
+**Conversion funnel (30 d):** 15 unique visitors → 142 unique cloners → 0 stars gained → 0 downloads gained
 
 ## Where visitors come from (14-day window)
 
 
 | Popular path | Views | Unique |
 |---|---:|---:|
+| `/biterik/arxiv-daily-digest/blob/main/LICENSE.txt` | 2 | 2 |
 | `/biterik/arxiv-daily-digest` | 1 | 1 |
 | `/biterik/arxiv-daily-digest/blob/main/SETUP_GUIDE.md` | 1 | 1 |
 | `/biterik/arxiv-daily-digest/blob/main/docs/github-actions.md` | 1 | 1 |
 | `/biterik/arxiv-daily-digest/blob/main/requirements.txt` | 1 | 1 |
+| `/biterik/arxiv-daily-digest/commits/main/LICENSE.txt` | 1 | 1 |
 
 ## Releases
 
@@ -82,7 +84,7 @@ Interactive dashboard: [index.html](index.html) on this branch (raw URLs don't
 render HTML — view it via GitHub Pages on the vitals branch, the repo-vitals
 hub, or locally: `git clone -b vitals … && python -m http.server`).
 A copy of this report named with the repo and today's date lives at
-[reports/biterik-arxiv-daily-digest-2026-11-29.md](reports/biterik-arxiv-daily-digest-2026-11-29.md)
+[reports/biterik-arxiv-daily-digest-2026-11-30.md](reports/biterik-arxiv-daily-digest-2026-11-30.md)
 — safe to download standalone.
 
 <sub>[repo-vitals](https://github.com/biterik/repo-vitals) by Erik Bitzek —
